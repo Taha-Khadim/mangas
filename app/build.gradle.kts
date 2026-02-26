@@ -307,3 +307,7 @@ buildscript {
         classpath(kotlinx.gradle)
     }
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
